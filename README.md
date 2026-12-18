@@ -1,5 +1,10 @@
 # Namazi Hospital Medical RAG
 
+<p align="center">
+  <img src="https://payamfirouzfar.github.io/assets/namazi-rag.svg" alt="namazi-rag custom 3D project illustration" width="100%" />
+</p>
+
+
 [![tests](https://github.com/payamfirouzfar/namazi-rag/actions/workflows/tests.yml/badge.svg)](https://github.com/payamfirouzfar/namazi-rag/actions/workflows/tests.yml)
 
 Ask a medical question in English or Persian and get a short answer with book and page citations. The app searches 20 public guidelines (WHO, KDIGO, GOLD), gives the best passages to a local LLM, and the LLM may only use those passages. When the books don't have the answer, it says "I don't know" and stops there.
