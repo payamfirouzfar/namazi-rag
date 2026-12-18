@@ -8,6 +8,11 @@ The LLM runs locally through Ollama, so a question never leaves the machine. Bel
 
 **Contents:** [Examples](#examples) · [How it works](#how-it-works) · [Why these choices](#why-these-choices) · [Results](#results) · [Speed, latency and cost](#speed-latency-and-cost) · [Many users and Grafana](#many-users-and-grafana) · [Experiments](#experiments) · [What it can't do yet](#what-it-cant-do-yet) · [FAQ](#faq) · [Run it](#run-it) · [Layout](#project-layout)
 
+
+![Right passage in the top 5: BM25 only 0.449, embeddings only 0.729, BM25 plus embeddings 0.766, with reranker 0.888](docs/img/retrieval-hit-rate.svg)
+
+![Answers citing the right passage: English 46 of 58 to 52 of 58, Persian 34 of 49 to 41 of 49](docs/img/citation-before-after.svg)
+
 ## Examples
 
 These are real answers from the running app (the guidelines are the knowledge base).
